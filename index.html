@@ -1,0 +1,265 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Estates - Your Ultimate Real Estate Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar enhanced-navbar">
+        <div class="container">
+            <div class="logo"><i class="fa-solid fa-building"></i> Elite Estates</div>
+            <div style="display: flex; align-items: center;">
+                <div class="hamburger" id="hamburger-menu">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li class="dropdown">
+                    <a href="#buy"><i class="fa-solid fa-cart-shopping"></i> Buy</a>
+                    <div class="dropdown-content">
+                        <a href="#buy-house">Buy House</a>
+                        <a href="#buy-land">Buy Land</a>
+                        <a href="#buy-commercial">Buy Commercial</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#rent"><i class="fa-solid fa-key"></i> Rent</a>
+                    <div class="dropdown-content">
+                        <a href="#rent-house">Rent House</a>
+                        <a href="#rent-apartment">Rent Apartment</a>
+                        <a href="#rent-commercial">Rent Commercial</a>
+                    </div>
+                </li>
+                <li><a href="#sell"><i class="fa-solid fa-tag"></i> Sell</a></li>
+                <li><a href="#projects"><i class="fa-solid fa-diagram-project"></i> Projects</a></li>
+                <li><a href="#insights"><i class="fa-solid fa-lightbulb"></i> Insights</a></li>
+                <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="search-bar">
+                <input type="text" placeholder="Search properties, locations...">
+                <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero enhanced-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1><span class="highlight">Discover Your Dream Property</span></h1>
+                <p>Buy, Sell, Rent - Everything Real Estate in One Place</p>
+                <div class="hero-buttons">
+                    <a href="#buy" class="btn primary"><i class="fa-solid fa-cart-shopping"></i> Buy Now</a>
+                    <a href="#rent" class="btn secondary"><i class="fa-solid fa-key"></i> Rent Options</a>
+                    <a href="#sell" class="btn tertiary"><i class="fa-solid fa-tag"></i> Sell Your Property</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Modern Home" class="hero-img">
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#featured"><i class="fa-solid fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section id="featured" class="section enhanced-section">
+        <div class="container">
+            <h2><i class="fa-solid fa-star"></i> Featured Properties</h2>
+            <div class="property-grid">
+                <div class="property-card animated-card">
+                    <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=800&q=80" alt="Luxury Villa">
+                    <h3>Luxury Villa</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> City Center | <i class="fa-solid fa-dollar-sign"></i> $500,000</p>
+                    <a href="#" class="btn small"><i class="fa-solid fa-eye"></i> View Details</a>
+                </div>
+                <div class="property-card animated-card">
+                    <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80" alt="Prime Land Plot">
+                    <h3>Prime Land Plot</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> Suburbs | <i class="fa-solid fa-dollar-sign"></i> $200,000</p>
+                    <a href="#" class="btn small"><i class="fa-solid fa-eye"></i> View Details</a>
+                </div>
+                <div class="property-card animated-card">
+                    <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=800&q=80" alt="Modern Apartment">
+                    <h3>Modern Apartment</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> Downtown | <i class="fa-solid fa-dollar-sign"></i> $2,000/month</p>
+                    <a href="#" class="btn small"><i class="fa-solid fa-eye"></i> View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buy Section -->
+    <section id="buy" class="section alternate">
+        <div class="container">
+            <h2>Buy Properties</h2>
+            <div class="sub-sections">
+                <div id="buy-house">
+                    <h3>Buy a House</h3>
+                    <p>Explore a wide range of houses from cozy homes to luxurious mansions. Use our filters for budget, location, amenities like pools, gardens, and more.</p>
+                    <ul>
+                        <li>Residential houses</li>
+                        <li>Villas and bungalows</li>
+                        <li>Custom search by sq ft, bedrooms, etc.</li>
+                    </ul>
+                </div>
+                <div id="buy-land">
+                    <h3>Buy Land</h3>
+                    <p>Find the perfect plot for your dream project. Agricultural, residential, or commercial lands available with detailed zoning info.</p>
+                    <ul>
+                        <li>Plot sizes from small to large</li>
+                        <li>Location-based searches</li>
+                        <li>Legal and environmental details</li>
+                    </ul>
+                </div>
+                <div id="buy-commercial">
+                    <h3>Buy Commercial</h3>
+                    <p>Office spaces, shops, warehouses - all in one place with ROI estimates and market trends.</p>
+                    <ul>
+                        <li>Shops and offices</li>
+                        <li>Warehouses and factories</li>
+                        <li>Investment guides</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rent Section -->
+    <section id="rent" class="section">
+        <div class="container">
+            <h2>Rent Properties</h2>
+            <div class="sub-sections">
+                <div id="rent-house">
+                    <h3>Rent a House</h3>
+                    <p>Fully furnished or unfurnished houses for short or long-term rent. Pet-friendly options available.</p>
+                    <ul>
+                        <li>Family homes</li>
+                        <li>Bachelor pads</li>
+                        <li>Lease agreements info</li>
+                    </ul>
+                </div>
+                <div id="rent-apartment">
+                    <h3>Rent an Apartment</h3>
+                    <p>Studio, 1BHK, 2BHK apartments with amenities like gym, parking.</p>
+                    <ul>
+                        <li>High-rise buildings</li>
+                        <li>Gated communities</li>
+                        <li>Utility inclusions</li>
+                    </ul>
+                </div>
+                <div id="rent-commercial">
+                    <h3>Rent Commercial</h3>
+                    <p>Flexible leasing for businesses with customizable spaces.</p>
+                    <ul>
+                        <li>Office rentals</li>
+                        <li>Retail spaces</li>
+                        <li>Co-working options</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sell Section -->
+    <section id="sell" class="section alternate">
+        <div class="container">
+            <h2>Sell Your Property</h2>
+            <p>List your property easily with our step-by-step guide. Get free valuations, professional photos, and marketing tips.</p>
+            <ul>
+                <li>Quick listing form</li>
+                <li>Market analysis tools</li>
+                <li>Agent connections</li>
+                <li>Legal assistance resources</li>
+            </ul>
+            <a href="#" class="btn primary">Start Selling</a>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>Upcoming Projects</h2>
+            <p>Explore new real estate developments with detailed plans, timelines, and investment opportunities.</p>
+            <div class="project-grid">
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/300x200?text=Project+1" alt="Project 1">
+                    <h3>Green Valley Residences</h3>
+                    <p>Eco-friendly homes starting at $300,000</p>
+                </div>
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/300x200?text=Project+2" alt="Project 2">
+                    <h3>Urban Heights</h3>
+                    <p>High-rise apartments with city views</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insights Section -->
+    <section id="insights" class="section alternate">
+        <div class="container">
+            <h2>Real Estate Insights</h2>
+            <p>Stay informed with market trends, price indices, legal updates, home improvement tips, financing options, tax benefits, and more.</p>
+            <ul>
+                <li>Market reports</li>
+                <li>Investment advice</li>
+                <li>Home decor ideas</li>
+                <li>Mortgage calculators (coming soon)</li>
+                <li>Neighborhood reviews</li>
+                <li>Sustainability in real estate</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="text" placeholder="Subject">
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn primary">Send Message</button>
+            </form>
+            <div class="contact-info">
+                <p>Email: info@eliteestates.com</p>
+                <p>Phone: +91-91123-18936</p>
+                <p>Address: 123 Real Estate Blvd, City, State</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="enhanced-footer">
+        <div class="container">
+            <div class="footer-brand">
+                <span class="logo"><i class="fa-solid fa-building"></i> Elite Estates</span>
+            </div>
+            <ul class="footer-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#">FAQ</a></li>
+            </ul>
+            <div class="footer-social">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <p>&copy; 2026 Elite Estates. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
