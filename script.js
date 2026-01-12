@@ -61,3 +61,37 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 });
+
+  const mainText = "Discover Your Dream Property,";
+  const subText = "Buy, Sell, Rent - Everything Real Estate in One Place";
+
+  const mainEl = document.getElementById("typing-text");
+  const subEl = document.getElementById("typing-subtext");
+
+  let i = 0;
+  let j = 0;
+
+  function typeMain() {
+    if (i < mainText.length) {
+      mainEl.textContent += mainText.charAt(i);
+      i++;
+      setTimeout(typeMain, 80);
+    } else {
+      mainEl.classList.add("cursor");
+      setTimeout(typeSub, 500);
+    }
+  }
+
+  function typeSub() {
+    mainEl.classList.remove("cursor");
+    subEl.classList.add("cursor");
+    if (j < subText.length) {
+      subEl.textContent += subText.charAt(j);
+      j++;
+      setTimeout(typeSub, 80);
+    } else {
+      subEl.classList.remove("cursor");
+    }
+  }
+
+  window.onload = typeMain;
