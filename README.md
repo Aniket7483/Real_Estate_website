@@ -26,7 +26,7 @@ A modern and responsive real estate website designed to showcase properties, pro
 
 Below is a preview of the homepage:
 
-![Homepage Screenshot](./screenshots/home_page.png)
+![Homepage Screenshot](./background/home_page.png)
 
 ## 📂 Project Structure
 
